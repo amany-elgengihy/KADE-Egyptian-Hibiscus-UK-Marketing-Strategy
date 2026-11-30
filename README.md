@@ -1,5 +1,7 @@
 # KADÉ – Egyptian Hibiscus Branding & Digital Marketing Strategy for the UK Market
 
+![KADÉ Project Infographic](KADE-Infographic_edited.png)
+
 > **Digital Egypt Pioneers Initiative (DEPI) – Digital Marketing Specialist Track | Capstone Project**
 
 **Brand:** KADÉ (virtual brand) · **Product:** Egyptian hibiscus (karkadeh) · **Target market:** United Kingdom (B2C, with selective B2B) · **Team:** 6 members
