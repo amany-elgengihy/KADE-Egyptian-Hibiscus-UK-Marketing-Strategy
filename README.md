@@ -76,9 +76,9 @@ Certified organic · Caffeine-free · Sugar-free · Gluten-free · Dairy-free
 | 2. Market research & consumer insights | Competitor and product research; review and community analysis | October 2026 | *Hibiscus UK Market Research & Consumer Insights* sheet |
 | 3. Strategic analysis | Individual PEST, SWOT and SMART analyses, consolidated into one team analysis and executive summary; team decisions agreed on Zoom | October – November 2026 | *PEST, SWOT & SMART Objectives* sheet |
 | 4. Brand identity & personas | Logo, colour palette, typography, packaging designs, buyer personas, brand and content guidelines | October – November 2026 | *Brand Designs & Buyer Personas* sheet |
-| 5. Content planning & execution | 21-post content calendar (Awareness, Educational, Engagement, Product Promotion); drafting, review, approval and publishing | 3 – 28 November 2026 | *Team Content & Execution* sheet; KADÉ social media pages |
-| 6. Paid campaign | Campaign video and Meta awareness campaign targeting UK audiences | Launch: 14 November 2026 | Campaign results |
-| 7. Final submission | Final presentation, results and GitHub submission | [Date] | Final presentation and this repository |
+| 5. Content planning & execution | 21-post content calendar (Awareness, Educational, Engagement, Product Promotion); drafting, review, approval and publishing | 3 – 28 November 2026 | *Team Content & Execution* sheet; KADÉ Facebook page |
+| 6. Paid campaign | Campaign video and Meta awareness campaign targeting UK audiences | 21 – 27 November 2026 | Campaign results (see KPIs) |
+| 7. Final submission | Final presentation, project infographic and GitHub submission | Final discussion: 5 December 2026 | Final presentation and this repository |
 
 **Content approval workflow:** Draft → Team Leader review → Revisions if required → Approval → Publication by the Team Leader through KADÉ's official accounts.
 
@@ -86,7 +86,7 @@ Certified organic · Caffeine-free · Sugar-free · Gluten-free · Dairy-free
 
 | Member | Role | Contributions |
 |---|---|---|
-| Amany Elgengihy | Project Originator, Team Leader & Marketing Strategist | The project idea and concept, the KADÉ brand name and the visual identity were conceived by the Project Originator, who also serves as Team Leader and Marketing Strategist.<br><br><b>Strategy and concept</b><br>• Originated the project idea and the KADÉ brand name<br>• Defined the overall strategy for entering the UK market, covering market and competitor research, audience analysis, brand positioning and digital marketing planning<br>• Proposed an interactive QR code linking UK consumers unfamiliar with hibiscus to hot and cold drink recipes<br>• Defined the brand positioning (accessible premium) and wrote the USP: <i>Authentic Egyptian Hibiscus, Made Easy — Tailored to Your Taste</i>, supported by the product attributes: certified organic, caffeine-free, sugar-free, gluten-free and dairy-free<br><br><b>Brand identity</b><br>• Designed the KADÉ logo, packaging designs and taglines, and wrote the packaging copy<br>• Developed the buyer personas (<i>Sophie Williams</i> and <i>James Carter</i>)<br>• Created the KADÉ Facebook page and cover image<br>• Wrote the brand and content guidelines (colour palette, typography, visual formats, and rules on health, organic and sales claims)<br>• Defined the product information: formats, pack sizes and proposed UK prices<br><br><b>Research and analysis</b><br>• Led the UK market research and compiled the research sources for the team, including UK competitors, product research and consumer communities<br>• Built all of the project's Google Sheets, including the templates the team used for their individual research and analysis<br>• Researched competitor products and consumer reviews, and completed a full individual PEST, SWOT and SMART analysis<br>• Consolidated the six members' individual analyses into the team's final PEST, SWOT and SMART analysis, removing duplication and highlighting the decisions the team needed to make<br>• Wrote the executive summary in English and Arabic, and a guide to non-compliance risks (food safety, labelling, organic and health claims)<br><br><b>Team leadership and content execution</b><br>• Leads the six-member team: assigns responsibilities and organises and runs the team meetings<br>• Guides and reviews each member's work, requests revisions where needed and approves final outputs<br>• Follows up on progress and deadlines, and supports team members until their work is delivered<br>• Created the 21-post content calendar, defining the four content pillars (Awareness, Educational, Engagement and Product Promotion) and all post topics, assigned posts to each member and built the execution dashboard<br>• Created social media posts [to be confirmed], including KADÉ-01 "Why KADÉ? Our Brand Vision"<br>• Set up the content approval workflow, and publishes all posts on the KADÉ page<br>• Produced the campaign video and launched the paid Meta awareness campaign targeting UK audiences on 14 November 2026<br>• Prepares and delivers the final project presentation<br>• Built and manages this GitHub repository and the project's submission |
+| Amany Elgengihy | Project Originator, Team Leader & Marketing Strategist | The project idea and concept, the KADÉ brand name and the visual identity were conceived by the Project Originator, who also serves as Team Leader and Marketing Strategist.<br><br><b>Strategy and concept</b><br>• Originated the project idea and the KADÉ brand name<br>• Defined the overall strategy for entering the UK market, covering market and competitor research, audience analysis, brand positioning and digital marketing planning<br>• Proposed an interactive QR code linking UK consumers unfamiliar with hibiscus to hot and cold drink recipes<br>• Defined the brand positioning (accessible premium) and wrote the USP: <i>Authentic Egyptian Hibiscus, Made Easy — Tailored to Your Taste</i>, supported by the product attributes: certified organic, caffeine-free, sugar-free, gluten-free and dairy-free<br><br><b>Brand identity</b><br>• Designed the KADÉ logo, packaging designs and taglines, and wrote the packaging copy<br>• Developed the buyer personas (<i>Sophie Williams</i> and <i>James Carter</i>)<br>• Created the KADÉ Facebook page and cover image<br>• Wrote the brand and content guidelines (colour palette, typography, visual formats, and rules on health, organic and sales claims)<br>• Defined the product information: formats, pack sizes and proposed UK prices<br><br><b>Research and analysis</b><br>• Led the UK market research and compiled the research sources for the team, including UK competitors, product research and consumer communities<br>• Built all of the project's Google Sheets, including the templates the team used for their individual research and analysis<br>• Researched competitor products and consumer reviews, and completed a full individual PEST, SWOT and SMART analysis<br>• Consolidated the six members' individual analyses into the team's final PEST, SWOT and SMART analysis, removing duplication and highlighting the decisions the team needed to make<br>• Wrote the executive summary in English and Arabic, and a guide to non-compliance risks (food safety, labelling, organic and health claims)<br><br><b>Team leadership and content execution</b><br>• Leads the six-member team: assigns responsibilities and organises and runs the team meetings<br>• Guides and reviews each member's work, requests revisions where needed and approves final outputs<br>• Follows up on progress and deadlines, and supports team members until their work is delivered<br>• Created the 21-post content calendar, defining the four content pillars (Awareness, Educational, Engagement and Product Promotion) and all post topics, assigned posts to each member and built the execution dashboard<br>• Created social media posts [to be confirmed], including KADÉ-01 "Why KADÉ? Our Brand Vision"<br>• Set up the content approval workflow, and publishes all posts on the KADÉ page<br>• Produced the campaign video for the paid Meta awareness campaign targeting UK audiences, which ran from 21 to 27 November 2026<br>• Prepares and delivers the final project presentation<br>• Built and manages this GitHub repository and the project's submission |
 | Rania Lotfy | Team Member | Competitor and community research (Natur Boutique, Quora); individual PEST, SWOT and SMART analysis; social media posts [to be confirmed] |
 | Israa Ali | Team Member | Competitor research (Shibui Tea); individual PEST, SWOT and SMART analysis; social media posts [to be confirmed] |
 | Rana Mahmoud | Team Member | Consumer insights from Reddit discussions; competitor research (The Natural Health Market); social media posts [to be confirmed] |
@@ -104,21 +104,31 @@ Each team member may showcase only her own listed contributions in her portfolio
 | Brand awareness | Reach 100,000 unique users in the UK target audience | First 6 months | Deduplicated UK reach; impressions; frequency |
 | Consumer research | Collect 150 valid responses from UK target consumers | First 3 months | Valid survey responses; purchase intention; price acceptance |
 | Website traffic | Generate 5,000 website sessions from the UK | First 6 months | GA4 UK sessions; channel mix; engaged sessions |
-| Community growth | Reach 2,000 combined Instagram and TikTok followers | First 6 months | Follower count; net growth; engagement rate |
+| Community growth | Reach 2,000 social media followers | First 6 months | Follower count; net growth; engagement rate |
 | Email lead generation | Acquire 300 consent-based email subscribers | First 6 months | Opted-in subscribers; sign-up conversion rate |
 | B2B lead generation | Generate 30 qualified UK trade leads | First 90 days | Qualified B2B leads recorded in CRM |
 | B2B meetings | Secure 10 meetings with prospective UK trade buyers | First 90 days | Completed or confirmed buyer meetings |
-| Content marketing | Publish 16 educational and lifestyle posts | First 8 weeks | Published posts across selected channels |
+| Content marketing | Publish 21 posts across four content pillars | 4 weeks | Published posts |
 
-### Capstone execution KPIs (actual project activity)
+### Capstone execution results (actual project activity)
 
-| KPI | Target | Result |
+**Organic content – KADÉ Facebook page, 3 – 28 November 2026**
+
+| KPI | Plan | Result |
 |---|---|---|
-| Posts published on Facebook & Instagram | 21 | [To be updated] |
-| Total reach | [Target] | [To be updated] |
-| Total engagement | [Target] | [To be updated] |
-| Meta campaign reach (UK) | [Target] | [To be updated] |
-| Meta campaign cost per result | [Target] | [To be updated] |
+| Posts published | 21 | [To be confirmed] |
+| Organic reach | – | [To be updated] |
+| Organic engagement | – | [To be updated] |
+
+**Paid Meta awareness campaign, 21 – 27 November 2026** (source: Meta Ads Manager)
+
+| KPI | Result |
+|---|---|
+| Reach | 7,646 people |
+| Impressions | 10,276 |
+| Frequency (impressions ÷ reach) | about 1.3 |
+| Total spend | EGP 877.19 |
+| Cost per 1,000 people reached | EGP 114.73 |
 
 ## 7. Instructor
 
@@ -128,13 +138,13 @@ Each team member may showcase only her own listed contributions in her portfolio
 
 | File | Contents | Link |
 |---|---|---|
-| Hibiscus UK Market Research & Consumer Insights | Competitor research, review and community insights, final product decisions | [Google Drive link] |
-| PEST, SWOT & SMART Objectives | Individual and consolidated analyses, SMART objectives, executive summary (EN/AR) | [Google Drive link] |
-| Brand Designs & Buyer Personas | Logo, buyer personas, packaging designs, brand and content guidelines, product information | [Google Drive link] |
-| Team Content & Execution | Content calendar, individual post briefs, execution dashboard | [Google Drive link] |
-| Canva designs | Logo, packaging and social media designs | [Canva link] |
-| Final presentation | Capstone presentation | [Google Drive / Canva link] |
-| KADÉ Facebook page | Published content | [Facebook link] |
+| Hibiscus UK Market Research & Consumer Insights | Competitor research, review and community insights, final product decisions | [Open in Google Sheets](https://docs.google.com/spreadsheets/d/1bj4-rGuNw6SXcPJodeXi78LCnWU_bRE1U6ik1jmY-qo/edit?usp=sharing) |
+| PEST, SWOT & SMART Objectives | Individual and consolidated analyses, SMART objectives, executive summary (EN/AR) | [Open in Google Sheets](https://docs.google.com/spreadsheets/d/19D6Fq8Z9GCMr4frg-E3_tH7AI7qPYcAOfXMG1Op_nyg/edit?usp=sharing) |
+| Brand Designs & Buyer Personas | Logo, buyer personas, packaging designs, brand and content guidelines, product information | [Open in Google Sheets](https://docs.google.com/spreadsheets/d/19-iR0Vs_s-4jimNP1eiQVME5sKSbdEuDFxo3FXnjO7Y/edit?usp=sharing) |
+| Team Content & Execution | Content calendar, individual post briefs, execution dashboard | [Open in Google Sheets](https://docs.google.com/spreadsheets/d/17HzzBenZaqvHjp9xoHi9hRLDNY-FKqnsGFD7zPspex0/edit?usp=sharing) |
+| Project infographic | One-page summary of the project | [KADE-Infographic_edited.png](KADE-Infographic_edited.png) |
+| Final presentation | Capstone presentation (PDF) | [Google Drive link] |
+| KADÉ Facebook page | Published content | [Visit the KADÉ Facebook page](https://www.facebook.com/profile.php?id=61595688905726) |
 
 ## Sources
 
